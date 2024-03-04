@@ -1,10 +1,21 @@
 Welcome to the svelte-reactive-form wiki!
 
+To publish to npm is by edit the package.json files then executing the commands:
 
-One way to publish to npm is by editing the package.json files then executing the commands:
+1. Make sure you have access rights to the NPM organizations related, namely:
 
-`npm login`
+a. `https://www.npmjs.com/settings/svelte-reactive-form/packages`
 
-then after logging in with an npm account that has write permissions:
+b. `https://www.npmjs.com/settings/wetix/packages`
 
-`npm publish --access public`
+Note: we're working on moving responsive-ui package into responsive-ui orgnisations.
+
+2. After you're done with the development run ``` npm run gitcommit ```
+
+3. Push your changes
+
+4. `npm login` to log in with your npm account that has write permissions and enter authenticator pin if needed
+
+5. `npm publish --access public`
+
+6. Check the results on your terminal
